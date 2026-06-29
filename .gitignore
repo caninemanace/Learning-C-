@@ -1,0 +1,14 @@
+# Compiled executables
+First
+main
+*.out
+*.exe
+
+# Object files
+*.o
+
+# Debug files
+*.dSYM/
+
+# VS Code settings (optional)
+# .vscode/
